@@ -3,5 +3,4 @@ com\qualifier\bfhl\controller\BfhlController.class
 com\qualifier\bfhl\BfhlApplication.class
 com\qualifier\bfhl\exception\GlobalExceptionHandler.class
 com\qualifier\bfhl\service\BfhlService.class
-com\qualifier\bfhl\BfhlApplication$1.class
 com\qualifier\bfhl\dto\BfhlResponse.class

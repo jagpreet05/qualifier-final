@@ -5,6 +5,7 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 /**
  * Response DTO for BFHL API
  * Returns success status, official email, and data
+ * NO LOMBOK - Manual Constructors, Getters and Setters
  */
 public class BfhlResponse {
     @JsonProperty("is_success")
@@ -15,33 +16,37 @@ public class BfhlResponse {
 
     private Object data;
 
+    // No-Args Constructor
     public BfhlResponse() {
     }
 
+    // All-Args Constructor
     public BfhlResponse(boolean isSuccess, String officialEmail, Object data) {
         this.isSuccess = isSuccess;
         this.officialEmail = officialEmail;
         this.data = data;
     }
 
+    // Manual Getters
     public boolean isSuccess() {
         return isSuccess;
-    }
-
-    public void setSuccess(boolean success) {
-        isSuccess = success;
     }
 
     public String getOfficialEmail() {
         return officialEmail;
     }
 
-    public void setOfficialEmail(String officialEmail) {
-        this.officialEmail = officialEmail;
-    }
-
     public Object getData() {
         return data;
+    }
+
+    // Manual Setters
+    public void setSuccess(boolean success) {
+        isSuccess = success;
+    }
+
+    public void setOfficialEmail(String officialEmail) {
+        this.officialEmail = officialEmail;
     }
 
     public void setData(Object data) {

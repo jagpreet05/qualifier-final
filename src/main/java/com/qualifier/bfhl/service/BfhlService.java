@@ -10,6 +10,7 @@ import java.util.stream.Collectors;
 /**
  * Service layer for BFHL API business logic
  * Handles fibonacci, prime, lcm, hcf, and AI operations
+ * NO LOMBOK - Manual Constructor
  */
 @Service
 public class BfhlService {
@@ -20,6 +21,7 @@ public class BfhlService {
 
     private final RestClient restClient;
 
+    // Manual Constructor
     public BfhlService(RestClient restClient) {
         this.restClient = restClient;
     }

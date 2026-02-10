@@ -1,0 +1,46 @@
+# .dockerignore - Exclude unnecessary files from Docker build
+
+# Maven
+target/
+!target/*.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Documentation (not needed in container)
+README.md
+QUICKSTART.md
+DOCKER_DEPLOY.md
+build-log.txt
+
+# Scripts
+run.bat
+run.ps1
+compile.bat

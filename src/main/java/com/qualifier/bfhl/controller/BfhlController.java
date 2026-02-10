@@ -13,14 +13,17 @@ import java.util.Map;
 /**
  * REST Controller for BFHL API
  * Provides health check and BFHL endpoints
+ * NO LOMBOK - Manual Constructor
  */
 @RestController
+@CrossOrigin(origins = "*")
 public class BfhlController {
 
     private static final String OFFICIAL_EMAIL = "jagpreet.27@chitkara.edu.in";
 
     private final BfhlService bfhlService;
 
+    // Manual Constructor
     public BfhlController(BfhlService bfhlService) {
         this.bfhlService = bfhlService;
     }
